@@ -49,6 +49,10 @@ individual-level wage data.
 association with wages but a slightly negative within-occupation 
 association over time.
 
+<div align="center">
+<img src="assets/ai_metrics.svg" width="100%"/>
+</div>
+
 [View Repository →](https://github.com/o0o0o04680/Special_Project-AI-Demand-and-the-Wage-Premium)
 
 ---
