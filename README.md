@@ -1,36 +1,132 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a2a6c,100:2a5298&height=240&section=header&text=Yu-Lung%20Chen&fontColor=ffffff&fontSize=46&desc=MA%20Economics%20%20@%20NYU&descSize=18&descAlignY=72&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a2a6c,100:2a5298&height=240&section=header&text=Yu-Lung%20Chen&fontColor=ffffff&fontSize=46&desc=M.A.%20in%20Economics%20%7C%20New%20York%20University&descSize=18&descAlignY=72&animation=fadeIn"/>
+
+**Economics · Econometrics · Data Science**
+
+Labor Economics | Applied Microeconomics | Quantitative Research
 
 </div>
 
-# 👋 Hi there
+## 👋 About Me
 
-I'm a recent MA Economics graduate working at the intersection of labor economics, technology, and applied microeconometrics, using large administrative and online job-posting data to study how labor markets evolve. My focus is on clean identification, reproducible pipelines, and turning messy data into credible economic evidence. I'm looking to bring this toolkit to data science, quantitative, and economic research roles where rigorous empirical work drives real decisions.
+I am a recent M.A. in Economics graduate from New York University, 
+interested in labor markets, technological change, and applied 
+microeconometrics.
 
-🌏 Taiwanese · Mandarin (native) · English (fluent)  |  🧮 CFA Level I (passed Feb 2026)
+My work combines economic reasoning, econometric modeling, and 
+large-scale data processing to understand how individuals, firms, 
+and labor markets respond to changing economic conditions.
 
- 
+I am interested in economic research, data science, and quantitative 
+roles where rigorous empirical analysis informs real-world decisions.
 
-# 🔬 Selected projects
+**Research Interests:** Applied Microeconomics · Labor Economics · 
+Public Economics · Economics of Technology · Expectations and Uncertainty
 
-**AI Skill Demand and the Wage Premium: Evidence from Online Job Postings**
-Processing 10.65M job postings in DuckDB / PyArrow, I build TF-IDF skill measures into an occupation-year panel merged with ACS microdata and estimate two-way fixed effects via `pyfixest`. The central finding is a within-occupation sign reversal: the positive cross-occupational link between AI skill demand and wages flips negative within occupation over time.
-<!-- Tip: drop a key figure here by committing the image to the repo, e.g. <img src="assets/ai_wage_figure.png" width="520"/> -->
+**Credentials:** Passed CFA Level I
 
-**Forecasting Volatility with Hybrid ARMA-EGARCH-XGBoost Models** 🏆
-1st place globally (138 teams), 2026 SAS Curiosity Cup. 60–75% RMSE reduction versus an ARMA-EGARCH baseline, with conformal prediction intervals roughly 15x narrower.
+**Languages:** Mandarin Chinese (Native) · English (Fluent)
 
-**Corporate Performance and CEO Compensation: Examining the Link Between Executive Pay and Financial Success**
-682 firm-year WRDS / Compustat panel with fixed and random effects, Hausman test, IV, and Driscoll-Kraay standard errors.
+<br>
 
-**Exploring Wage Dynamics in Taiwan, 1981–2021**
-Five-component log-additive wage decomposition with Bai-Perron structural breaks, identifying capital-deepening (K/L) deceleration as the dominant break.
+## 🔬 Selected Research & Projects
 
+### 01 | AI Skill Demand and the Wage Premium: Evidence from Online Job Postings
 
- 
+*Master's Thesis · Labor Economics · Applied Econometrics*
 
-# 🧰 My toolbox
+Examines the relationship between AI skill demand and wages across 
+and within occupations using large-scale online job postings and 
+individual-level wage data.
+
+| Category | Description |
+| :--- | :--- |
+| **Data** | 10.65 million job postings (2020–2025), ACS microdata, O*NET |
+| **Methods** | TF-IDF, semantic embeddings, weighted regression, two-way fixed effects |
+| **Tools** | Python, DuckDB, PyArrow, pyfixest |
+
+**Key Finding:** AI skill demand exhibits a positive cross-occupation 
+association with wages but a slightly negative within-occupation 
+association over time.
+
+[View Repository →](https://github.com/o0o0o04680/Special_Project-AI-Demand-and-the-Wage-Premium)
+
+---
+
+### 02 | Forecasting Volatility with Hybrid ARMA–EGARCH–XGBoost Models
+
+*Financial Econometrics · Machine Learning · Time Series Forecasting*
+
+🏆 **Global Champion — 2026 SAS Curiosity Cup**
+
+Develops a hybrid econometric and machine learning framework for 
+financial market volatility forecasting and uncertainty quantification.
+
+<table>
+<tr>
+<td align="center" width="33%">
+<h2>1 / 138</h2>
+Global Team Ranking
+</td>
+<td align="center" width="33%">
+<h2>60–75%</h2>
+RMSE Reduction
+</td>
+<td align="center" width="33%">
+<h2>~15×</h2>
+Narrower Prediction Intervals
+</td>
+</tr>
+</table>
+
+| Category | Description |
+| :--- | :--- |
+| **Methods** | ARMA, EGARCH, XGBoost, conformal prediction |
+| **Focus** | Volatility forecasting, residual modeling, uncertainty quantification |
+| **Tools** | Python, SAS |
+
+**Key Finding:** The hybrid framework improves forecasting accuracy 
+relative to the ARMA–EGARCH baseline while producing substantially 
+narrower conformal prediction intervals.
+
+---
+
+### 03 | Corporate Performance and CEO Compensation
+
+*Corporate Finance · Panel Data Econometrics*
+
+Investigates the relationship between executive compensation 
+and corporate financial performance using firm-level panel data.
+
+| Category | Description |
+| :--- | :--- |
+| **Data** | 682 firm-year observations, WRDS / Compustat |
+| **Methods** | Fixed effects, random effects, instrumental variables |
+| **Inference** | Hausman test, Driscoll–Kraay standard errors |
+
+---
+
+### 04 | Exploring Wage Dynamics in Taiwan, 1981–2021
+
+*Undergraduate Thesis · Labor Economics · Economic Growth*
+
+Examines the long-run determinants of wage dynamics in Taiwan 
+and identifies structural changes in the sources of wage growth.
+
+| Category | Description |
+| :--- | :--- |
+| **Period** | 1981–2021 |
+| **Methods** | Five-component log-additive wage decomposition, Bai–Perron structural breaks |
+| **Focus** | Wage growth, capital accumulation, structural transformation |
+
+**Key Finding:** Identifies the deceleration of capital deepening 
+as the dominant structural change in wage growth.
+
+<br>
+
+## 🧰 My Toolbox
 
 <p align="left">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="46" height="46"/>&nbsp;&nbsp;
@@ -41,34 +137,41 @@ Five-component log-additive wage decomposition with Bai-Perron structural breaks
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="46" height="46"/>&nbsp;&nbsp;
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="46" height="46"/>
 </p>
-Econometrics: panel and fixed effects (pyfixest) · IV and shift-share designs · time series (ARIMA / GARCH) · structural breaks · causal inference  |  Data: DuckDB · PyArrow · Azure SQL
 
- 
+| Domain | Methods & Tools |
+| :--- | :--- |
+| **Programming** | Python · R · Stata · SQL · SAS |
+| **Applied Econometrics** | OLS · GLM · Panel Data · Fixed Effects · IV |
+| **Causal Inference** | Difference-in-Differences · Regression Discontinuity · Shift-Share Designs |
+| **Time Series** | ARMA · GARCH · EGARCH · VAR · VECM · Structural Breaks |
+| **Machine Learning** | NLP · TF-IDF · Semantic Embeddings · XGBoost · Clustering · Conformal Prediction |
+| **Data Engineering** | DuckDB · PyArrow · Parquet · Azure SQL |
+| **Data Visualization** | Matplotlib · ggplot2 · Tableau · Power BI |
+| **Research Tools** | Git · GitHub · LaTeX · Jupyter · VS Code |
 
-# 📌 Featured repositories
+<br>
 
-<p align="left">
-<a href="https://github.com/o0o0o04680/Special_Project-AI-Demand-and-the-Wage-Premium">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=o0o0o04680&repo=Special_Project-AI-Demand-and-the-Wage-Premium&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff"/>
-</a>
-<!-- Add a second pinned repo by copying the block above and changing repo= -->
-<a href="https://github.com/o0o0o04680/Programming_for_Data_Science">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=o0o0o04680&repo=Programming_for_Data_Science&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff"/>
-</a>
-</p>
- 
-
-# 📊 Stats
+## 📊 GitHub Stats
 
 <div align="center">
+
 <img src="https://github-readme-stats.vercel.app/api?username=o0o0o04680&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" height="165"/>
+
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=o0o0o04680&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="165"/>
+
 <img src="https://streak-stats.demolab.com/?user=o0o0o04680&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9"/>
-</div><!--
-**o0o0o04680/o0o0o04680** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+</div>
 
+<br>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a2a6c,100:2a5298&height=100&section=footer"/>
+
+</div>
+
+<!--
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
