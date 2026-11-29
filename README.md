@@ -7,25 +7,23 @@
 
 
 
+
 ## Research Profile
 
-My research interests lie in **applied microeconomics**, 
-with a focus on how technological change, expectations, 
-and economic incentives shape individual and firm behavior.
+I am interested in understanding how technological change, 
+expectations, and economic incentives shape individual and 
+firm behavior. My research draws on applied econometrics 
+and large-scale microdata to study labor markets and 
+economic decision-making.
 
-I use econometric methods, large-scale microdata, and 
-computational techniques to investigate labor market 
-outcomes and economic decision-making.
+**Research Interests:** Applied Microeconomics, Labor Economics, 
+Public Economics, Economics of Technology, Expectations and Uncertainty.
 
-### Research Interests
-
-![Applied Microeconomics](https://img.shields.io/badge/Applied_Microeconomics-1a2a6c?style=flat-square)
-![Labor Economics](https://img.shields.io/badge/Labor_Economics-243b7a?style=flat-square)
-![Public Economics](https://img.shields.io/badge/Public_Economics-2a5298?style=flat-square)
-![Economics of Technology](https://img.shields.io/badge/Economics_of_Technology-3666a8?style=flat-square)
-![Expectations](https://img.shields.io/badge/Expectations_%26_Uncertainty-4279b8?style=flat-square)
+**Methodological Interests:** Applied Econometrics, 
+Causal Inference, Computational Methods.
 
 <br>
+
 
 
 ## 🎓 Education & Credentials
