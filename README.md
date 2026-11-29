@@ -3,11 +3,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a2a6c,100:2a5298&height=240&section=header&text=Yu-Lung%20Chen&fontColor=ffffff&fontSize=46&desc=M.A.%20in%20Economics%20%7C%20New%20York%20University&descSize=18&descAlignY=72&animation=fadeIn"/>
 
-**Economics · Econometrics · Data Science**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Economics+%26+Econometrics;Quantitative+Research;Labor+Economics+%26+Technology;Applied+Microeconomics;Data+Science"/>
 
-Labor Economics | Applied Microeconomics | Quantitative Research
 
-</div>
 
 ## 👋 About Me
 
@@ -167,7 +165,11 @@ as the dominant structural change in wage growth.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a2a6c,100:2a5298&height=100&section=footer"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/o0o0o04680/o0o0o04680/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/o0o0o04680/o0o0o04680/output/github-snake.svg"/>
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/o0o0o04680/o0o0o04680/output/github-snake.svg"/>
+</picture>
 
 </div>
 
