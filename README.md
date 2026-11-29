@@ -66,22 +66,9 @@ association over time.
 Develops a hybrid econometric and machine learning framework for 
 financial market volatility forecasting and uncertainty quantification.
 
-<table>
-<tr>
-<td align="center" width="33%">
-<h2>1 / 138</h2>
-Global Team Ranking
-</td>
-<td align="center" width="33%">
-<h2>60–75%</h2>
-RMSE Reduction
-</td>
-<td align="center" width="33%">
-<h2>~15×</h2>
-Narrower Prediction Intervals
-</td>
-</tr>
-</table>
+<div align="center">
+<img src="assets/sas_metrics.svg" width="100%"/>
+</div>
 
 | Category | Description |
 | :--- | :--- |
