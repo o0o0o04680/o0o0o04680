@@ -7,25 +7,41 @@
 
 
 
-## 👋 About Me
+## Research Profile
 
-I am a recent M.A. in Economics graduate from New York University, 
-interested in labor markets, technological change, and applied 
-microeconometrics.
+My research interests lie in **applied microeconomics**, 
+with a focus on how technological change, expectations, 
+and economic incentives shape individual and firm behavior.
 
-My work combines economic reasoning, econometric modeling, and 
-large-scale data processing to understand how individuals, firms, 
-and labor markets respond to changing economic conditions.
+I use econometric methods, large-scale microdata, and 
+computational techniques to investigate labor market 
+outcomes and economic decision-making.
 
-I am interested in economic research, data science, and quantitative 
-roles where rigorous empirical analysis informs real-world decisions.
+### Research Interests
 
-**Research Interests:** Applied Microeconomics · Labor Economics · 
-Public Economics · Economics of Technology · Expectations and Uncertainty
+![Applied Microeconomics](https://img.shields.io/badge/Applied_Microeconomics-1a2a6c?style=flat-square)
+![Labor Economics](https://img.shields.io/badge/Labor_Economics-243b7a?style=flat-square)
+![Public Economics](https://img.shields.io/badge/Public_Economics-2a5298?style=flat-square)
+![Economics of Technology](https://img.shields.io/badge/Economics_of_Technology-3666a8?style=flat-square)
+![Expectations](https://img.shields.io/badge/Expectations_%26_Uncertainty-4279b8?style=flat-square)
 
-**Credentials:** Passed CFA Level I
+<br>
 
-**Languages:** Mandarin Chinese (Native) · English (Fluent)
+## 🎓 Education & Credentials
+
+**Education**
+
+**New York University (NYU)**  
+Master of Arts in Economics · 2024–2026
+
+**Professional Credentials**
+
+![CFA](https://img.shields.io/badge/CFA-Level_I_Passed-1a2a6c?style=flat-square)
+![Securities](https://img.shields.io/badge/Taiwan-Securities_Representative-2a5298?style=flat-square)
+
+**Languages**
+
+Mandarin Chinese (Native) · English (Fluent)
 
 <br>
 
