@@ -27,23 +27,39 @@ outcomes and economic decision-making.
 
 <br>
 
+
 ## 🎓 Education & Credentials
 
-**Education**
+<div align="left">
+
+### Education
 
 **New York University (NYU)**  
-Master of Arts in Economics · 2024–2026
+M.A. in Economics | 2024–2026  
+*New York, United States*
 
-**Professional Credentials**
+**National Tsing Hua University (NTHU)**  
+B.A. in Economics | 2020–2024  
+*Hsinchu, Taiwan*
 
-![CFA](https://img.shields.io/badge/CFA-Level_I_Passed-1a2a6c?style=flat-square)
-![Securities](https://img.shields.io/badge/Taiwan-Securities_Representative-2a5298?style=flat-square)
+### Professional Qualifications
 
-**Languages**
+- **CFA Program** — Passed Level I
+- **Securities Representative Qualification** — Taiwan
+
+### Honors & Awards
+
+- 🏆 **2026 SAS Curiosity Cup — Global Champion**  
+  1st place among 138 teams worldwide
+
+### Languages
 
 Mandarin Chinese (Native) · English (Fluent)
 
+</div>
+
 <br>
+
 
 ## 🔬 Selected Research & Projects
 
