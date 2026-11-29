@@ -1,0 +1,61 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="140" viewBox="0 0 900 140">
+
+  <style>
+    .number {
+      font: bold 38px Arial, sans-serif;
+      fill: #58a6ff;
+    }
+    .label {
+      font: 15px Arial, sans-serif;
+      fill: #8b949e;
+    }
+  </style>
+
+  <g opacity="0">
+    <text x="150" y="65"
+          text-anchor="middle" class="number">
+      1 / 138
+    </text>
+    <text x="150" y="100"
+          text-anchor="middle" class="label">
+      Global Ranking
+    </text>
+    <animate attributeName="opacity"
+             from="0" to="1"
+             dur="1s" begin="0s"
+             fill="freeze"/>
+  </g>
+
+  <g opacity="0">
+    <text x="450" y="65"
+          text-anchor="middle" class="number">
+      60–75%
+    </text>
+    <text x="450" y="100"
+          text-anchor="middle" class="label">
+      RMSE Reduction
+    </text>
+    <animate attributeName="opacity"
+             from="0" to="1"
+             dur="1s" begin="0.4s"
+             fill="freeze"/>
+  </g>
+
+  <g opacity="0">
+    <text x="750" y="65"
+          text-anchor="middle" class="number">
+      ~15×
+    </text>
+    <text x="750" y="100"
+          text-anchor="middle" class="label">
+      Narrower Intervals
+    </text>
+    <animate attributeName="opacity"
+             from="0" to="1"
+             dur="1s" begin="0.8s"
+             fill="freeze"/>
+  </g>
+
+</svg>
