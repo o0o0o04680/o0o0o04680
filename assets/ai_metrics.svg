@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800" height="150" viewBox="0 0 800 150">
+
+  <style>
+    .number {
+      font: bold 52px Arial, sans-serif;
+      fill: #58a6ff;
+    }
+    .label {
+      font: 16px Arial, sans-serif;
+      fill: #8b949e;
+      letter-spacing: 2px;
+    }
+    .period {
+      font: 13px Arial, sans-serif;
+      fill: #8b949e;
+    }
+  </style>
+
+  <text x="400" y="65"
+        text-anchor="middle" class="number">
+
+    10.65M
+
+    <animate attributeName="opacity"
+             values="0;1"
+             dur="1.8s"
+             fill="freeze"/>
+
+    <animateTransform
+      attributeName="transform"
+      type="translate"
+      from="0 15"
+      to="0 0"
+      dur="1.8s"
+      fill="freeze"/>
+
+  </text>
+
+  <text x="400" y="100"
+        text-anchor="middle" class="label">
+    JOB POSTINGS ANALYZED
+  </text>
+
+  <text x="400" y="125"
+        text-anchor="middle" class="period">
+    2020 — 2025
+  </text>
+
+</svg>
