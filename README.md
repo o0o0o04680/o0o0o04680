@@ -204,11 +204,11 @@ as the dominant structural change in wage growth.
 
 ## 📊 GitHub Stats
 
-<div align="center">
+<p align="center">
+  <img src="./assets/images/github-stats.svg" height="165" alt="GitHub Stats"/>
+  <img src="./assets/images/top-langs.svg" height="165" alt="Top Languages"/>
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=o0o0o04680&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" height="165"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=o0o0o04680&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="165"/>
 
 <img src="https://streak-stats.demolab.com/?user=o0o0o04680&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9"/>
 
