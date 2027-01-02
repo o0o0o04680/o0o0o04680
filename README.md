@@ -179,6 +179,29 @@ as the dominant structural change in wage growth.
 
 <br>
 
+<h2 align="center">♟ Beyond Research</h2>
+
+<p align="center">
+  A small corner for interests outside economics and code.
+</p>
+
+<h3 align="center">Daily Chess Puzzle</h3>
+
+<p align="center">
+  A little challenge outside of work.<br>
+  White to move · Solve the daily position
+</p>
+
+<p align="center">
+  <img src="./assets/images/chess-puzzle.svg" alt="Daily chess puzzle" width="320"/>
+</p>
+
+<p align="center">
+  <a href="https://lichess.org/training/daily">
+    <img src="https://img.shields.io/badge/Play_on_Lichess-000000?style=for-the-badge&logo=lichess&logoColor=white" alt="Play on Lichess"/>
+  </a>
+</p>
+
 ## 📊 GitHub Stats
 
 <div align="center">
