@@ -209,21 +209,18 @@ as the dominant structural change in wage growth.
   <img src="./assets/images/top-langs.svg" height="165" alt="Top Languages"/>
 </p>
 
-
-<img src="https://streak-stats.demolab.com/?user=o0o0o04680&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9"/>
-
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=o0o0o04680&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="GitHub Streak Stats"/>
+</p>
 
 <br>
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/o0o0o04680/o0o0o04680/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/o0o0o04680/o0o0o04680/output/github-snake.svg"/>
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/o0o0o04680/o0o0o04680/output/github-snake.svg"/>
-</picture>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/o0o0o04680/o0o0o04680/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/o0o0o04680/o0o0o04680/output/github-snake.svg"/>
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/o0o0o04680/o0o0o04680/output/github-snake.svg"/>
+  </picture>
 </div>
 
 <!--
