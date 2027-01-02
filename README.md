@@ -9,10 +9,10 @@
   <a href="./assets/documents/YuLung_Chen_CV.pdf">
     <img src="https://img.shields.io/badge/Curriculum_Vitae-344B65?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Curriculum Vitae"/>
   </a>
-  <a href="https://www.linkedin.com/in/YOUR_USERNAME/">
+  <a href="https://www.linkedin.com/in/yulung-chen/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:yc7574@nyu.edu">
     <img src="https://img.shields.io/badge/Email-344B65?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
