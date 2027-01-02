@@ -1,0 +1,86 @@
+name: Daily Chess Puzzle
+
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-puzzle:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install python-chess requests
+
+      - name: Generate chess puzzle
+        run: |
+          python <<'PY'
+          import io
+          from pathlib import Path
+
+          import chess
+          import chess.pgn
+          import chess.svg
+          import requests
+
+          response = requests.get(
+              "https://lichess.org/api/puzzle/daily",
+              timeout=30
+          )
+          response.raise_for_status()
+          data = response.json()
+
+          puzzle = data["puzzle"]
+
+          if puzzle.get("fen"):
+              board = chess.Board(puzzle["fen"])
+          else:
+              game = chess.pgn.read_game(
+                  io.StringIO(data["game"]["pgn"])
+              )
+              board = game.end().board()
+
+          first_move = chess.Move.from_uci(puzzle["solution"][0])
+          if first_move not in board.legal_moves:
+              raise ValueError("Invalid puzzle position")
+
+          svg = chess.svg.board(
+              board=board,
+              orientation=board.turn,
+              size=320,
+              colors={
+                  "square light": "#EBDFCD",
+                  "square dark": "#789187"
+              }
+          )
+
+          output = Path("assets/images/chess-puzzle.svg")
+          output.parent.mkdir(parents=True, exist_ok=True)
+          output.write_text(svg, encoding="utf-8")
+          PY
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add assets/images/chess-puzzle.svg
+
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update daily chess puzzle"
+            git push
+          fi
