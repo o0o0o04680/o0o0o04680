@@ -5,8 +5,17 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Economics+%26+Econometrics;Quantitative+Research;Labor+Economics+%26+Technology;Applied+Microeconomics;Data+Science"/>
 
-
-
+<p align="center">
+  <a href="./assets/documents/YuLung_Chen_CV.pdf">
+    <img src="https://img.shields.io/badge/Curriculum_Vitae-344B65?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Curriculum Vitae"/>
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR_USERNAME/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-344B65?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
 ## Research Profile
 
