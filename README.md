@@ -189,7 +189,7 @@ as the dominant structural change in wage growth.
 
 <p align="center">
   A little challenge outside of work.<br>
-  White to move · Solve the daily position
+  Find the best move in today's puzzle.
 </p>
 
 <p align="center">
